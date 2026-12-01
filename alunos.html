@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Aluno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+
+<body>
+    <aside class="menu-lateral">
+
+        <nav>
+            <a href="menu.html" class="link-menu ativo">
+                <i class="fa-solid fa-house" style="color: rgb(177, 151, 252);"></i>
+                Início
+            </a>
+
+            <a href="alunos.html" class="link-menu">
+                <i class="fa-solid fa-user" style="color: rgb(177, 151, 252);"></i>
+                Alunos
+            </a>
+
+            <a href="turmas.html" class="link-menu">
+                <i class="fa-solid fa-house" style="color: rgb(177, 151, 252);"></i>
+                Turmas
+            </a>
+
+            <a href="projetos.html" class="link-menu">
+                <i class="fa-solid fa-file" style="color: rgb(177, 151, 252);"></i>
+                Projetos
+            </a>
+        </nav>
+
+        <a href="index.html" class="link-sair">
+            <i class="fa-solid fa-arrow-up-right-from-square" style="color: rgb(177, 151, 252);"></i>
+            Sair
+        </a>
+    </aside>
+
+    <main class="conteudo-principal">
+
+        <section class="area-cadastros">
+
+            <div class="cartao-formulario">
+                <h2>Cadastro de Aluno</h2>
+
+                <form class="formulario-cadastro">
+
+                    <div class="campo">
+                        <label for="nome-aluno">Nome</label>
+                        <input type="text" id="nome-aluno" placeholder="Digite o nome do aluno" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="turma-aluno">Turma</label>
+                        <select id="turma-aluno" required>
+                            <option value="">Selecione uma turma</option>
+                            <option>1DTM</option>
+                            <option>2DTM</option>
+                            <option>1ETM</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="botao-principal">
+                        Cadastrar aluno
+                    </button>
+
+                </form>
+            </div>
+
+            <div class="cartao-tabela">
+                <h2>Alunos cadastrados</h2>
+
+                <div class="area-tabela">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Turma</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Rayssa Fries Moretto Marques</td>
+                                <td>1DTM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Maria Clara da Silva Santos</td>
+                                <td>1DTM</td>
+                            </tr>
+                            <tr>
+                                <td>Isabella Léllis de Carvalho</td>
+                                <td>1DTM</td>
+                            </tr>
+                            <tr>
+                                <td>Julia Yukari Sato</td>
+                                <td>1ETM</td>
+                            <tr>
+                                <td>Rafael Pontolio Rosário</td>
+                                <td>1ETM</td>
+                            </tr>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
