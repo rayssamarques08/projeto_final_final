@@ -1,5 +1,5 @@
 * {
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Yeseva One", serif;
@@ -33,6 +33,7 @@ body {
     font-optical-sizing: auto;
     font-weight: weight;
     font-style: normal;
+    background-image: url(img/fundobonito.png);
 
 }
 
@@ -48,9 +49,9 @@ textarea {
     font: inherit;
 }
 
-/* ==============================
+/* 
    TELA DE LOGIN
-============================== */
+*/
 
 .pagina-login {
     display: flex;
@@ -58,7 +59,7 @@ textarea {
     align-items: center;
     min-height: 100vh;
     padding: 20px;
-    background-image: url('img/Nebulosa\ Roxa\ com\ Luas\ e\ Estrelas.png');
+    background-image: url('img/fundo\ login.png');
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -72,25 +73,20 @@ textarea {
     border-radius: 18px;
     text-align: center;
 }
-.caixa-login:hover{
-     border-color: #C4A7F5;
+
+.caixa-login:hover {
+    border-color: #C4A7F5;
     box-shadow: 0 0 15px rgba(196, 167, 245, 0.35);
 }
 
 
-.caixa-login h1 {
-    color: var(--branco);
-    margin-bottom: 10px;
-}
 
-.texto-login {
-    color: var(--cinza);
-    margin-bottom: 30px;
-}
 
-/* ==============================
+
+
+/* 
    CAMPOS
-============================== */
+ */
 
 .campo {
     display: flex;
@@ -106,7 +102,6 @@ textarea {
 }
 
 .campo input,
-.campo select,
 .campo textarea {
     width: 100%;
     padding: 12px;
@@ -118,29 +113,19 @@ textarea {
 }
 
 .campo input:focus,
-.campo select:focus,
 .campo textarea:focus {
     border-color: var(--roxo-claro);
     box-shadow: 0 0 8px rgba(196, 167, 245, 0.25);
 }
 
-.campo input::placeholder,
-.campo textarea::placeholder {
-    color: #91859F;
-}
-
-.campo select option {
-    background-color: var(--preto);
-    color: var(--branco);
-}
 
 .campo textarea {
     resize: vertical;
 }
 
-/* ==============================
+/* 
    BOTÕES
-============================== */
+ */
 
 .botao-principal {
     width: 100%;
@@ -162,9 +147,45 @@ textarea {
 
 
 
-/* ==============================
+/* 
    ESTRUTURA DO SISTEMA
-============================== */
+ */
+
+
+
+.link-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border-radius: 8px;
+    color: var(--branco);
+    font-size: 20px;
+}
+
+.link-sair {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    margin-top: auto;
+    border-radius: 8px;
+    color: var(--branco);
+    font-size: 20px;
+}
+
+.link-sair:hover,
+.link-menu:hover {
+    background-color: var(--roxo-medio);
+}
+
+
+
+.conteudo-principal {
+    margin-left: 250px;
+    padding: 40px;
+}
+
 
 .menu-lateral {
     width: 250px;
@@ -183,47 +204,6 @@ nav {
     gap: 70px;
 }
 
-.link-menu {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 13px;
-    border-radius: 8px;
-    color: var(--branco);
-    font-size: 20px;
-}
-
-.link-sair:hover,
-.link-menu:hover,
-.link-menu.ativo {
-    
-    background-color: var(--roxo-medio);
-}
-
-.link-sair {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 13px;
-    margin-top: auto;
-    border-radius: 8px;
-    color: var(--branco);
-    font-size: 20px;
-    
-}
-
-/* ==============================
-   CONTEÚDO PRINCIPAL
-============================== */
-
-.conteudo-principal {
-    margin-left: 250px;
-    padding: 40px;
-}
-
-/* ==============================
-   MENU INICIAL
-============================== */
 
 .area-menu {
     max-width: 1100px;
@@ -231,16 +211,13 @@ nav {
     text-align: center;
 }
 
-.area-menu h1 {
+h1 {
     font-size: 36px;
     margin-bottom: 10px;
     padding: 20px;
 }
 
-.area-menu>p {
-    color: var(--cinza);
-    margin-bottom: 40px;
-}
+
 
 .opcoes-menu {
     display: flex;
@@ -278,14 +255,10 @@ nav {
     color: var(--branco);
 }
 
-.cartao-menu p {
-    color: var(--cinza);
-    line-height: 1.5;
-}
 
-/* ==============================
-   FORMULÁRIOS E TABELAS
-============================== */
+/* 
+   FORMS E TABELAS
+ */
 
 .area-cadastros {
     display: flex;
@@ -364,78 +337,95 @@ tbody tr:hover {
     background-color: rgba(101, 65, 138, 0.15);
 }
 
-/* ==============================
-   RESPONSIVIDADE
-============================== */
-
 @media (max-width: 1000px) {
 
-    .area-cadastros {
-        flex-direction: column;
-    }
-
-    .cartao-formulario,
-    .cartao-tabela {
+    .menu-lateral {
         width: 100%;
-        flex: 1 1 auto;
+        height: auto;
+        position: relative;
+        padding: 20px;
+        border-right: none;
+        border-bottom: 1px solid var(--roxo-medio);
     }
 
-    .opcoes-menu {
-        flex-direction: column;
+    .menu-lateral nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
     }
 
-    .area-menu {
-        margin: 40px auto;
+    .link-menu {
+        width: calc(25% - 8px);
+        min-width: 0;
+        min-height: 55px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        gap: 8px;
+        font-size: 15px;
+        padding: 10px 5px;
+        border: 1px solid var(--roxo-borda);
+
+    }
+
+    .link-sair {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+        border: 1px solid var(--roxo-borda);
+
+    }
+
+    .conteudo-principal {
+        margin-left: 0;
+        padding: 25px;
     }
 }
 
 @media (max-width: 700px) {
 
     .menu-lateral {
-        width: 100%;
-        height: auto;
-        position: relative;
-        border-right: none;
-        border-bottom: 1px solid var(--roxo-medio);
+        padding: 15px;
     }
 
-    .titulo-menu {
-        margin-bottom: 20px;
-    }
-
-    .navegacao {
-        flex-direction: row;
-        flex-wrap: wrap;
+    .menu-lateral nav {
+        gap: 10px;
     }
 
     .link-menu {
-        flex: 1;
-        min-width: 100px;
-        justify-content: center;
-        flex-direction: column;
-        font-size: 13px;
+        width: calc(50% - 5px);
+        min-height: 50px;
+        font-size: 14px;
+
     }
 
     .link-sair {
-        margin-top: 20px;
-        justify-content: center;
+        font-size: 17px;
     }
 
     .conteudo-principal {
-        margin-left: 0;
-        padding: 25px 15px;
+        padding: 20px 12px;
     }
 
-    .cabecalho h1 {
-        font-size: 25px;
+    .area-menu {
+        margin: 30px auto;
     }
 
-    .cartao-formulario,
-    .cartao-tabela {
-        padding: 18px;
+    .area-menu h1 {
+        font-size: 27px;
     }
 
-    .caixa-login {
-        padding: 25px;
+    .cartao-menu {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .cartao-menu img {
+        width: 85px;
+        height: 85px;
     }
 }
